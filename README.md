@@ -1,4 +1,4 @@
-# Simple Calculator
+# Simple Calculator in c
 
 A simple yet advanced calculator program written in C that can perform basic and advanced mathematical operations.
 
